@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kijkers · castingbureau voor websitedieren</title>
+<meta name="description" content="Een panda, een vosje, een shiba en een koala. Ze doen niks. Behalve naar jou kijken.">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#FF9ECF">
+<link rel="icon" href="img/kop-panda.webp"><link rel="stylesheet" href="css/stijl.css">
+<link rel="preload" as="image" href="img/muur.webp"><link rel="preload" as="font" type="font/woff2" href="fonts/modak.woff2" crossorigin>
+</head>
+<body data-dier="panda">
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><filter id="ruw" x="-3%" y="-3%" width="106%" height="106%"><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="6"/></filter></svg>
+<div id="toneel" aria-hidden="true">
+  <div class="kleur"></div>
+  <div class="woord"></div>
+  <div class="muur"></div>
+  <canvas id="dieren"></canvas>
+  <div class="korrel"></div>
+</div>
+<header>
+  <a class="merk" href="#top">Kijkers<small>castingbureau voor websitedieren</small></a>
+  <a class="a8" href="https://autom8ted.be" aria-label="Een demo van Autom8ted"><span>een demo van</span><i></i></a>
+</header>
+<main id="top">
+  <section class="hero" aria-label="De kandidaat">
+    <h1 class="sr">Kijkers, dieren die je muis volgen</h1>
+    <div class="kaart" aria-live="polite"><b class="nr"></b><p class="cv"></p></div>
+    <div class="knoppen">
+      <div class="rij" role="group" aria-label="Kies een dier"></div>
+      <button class="volgende" type="button"><span>Volgende kandidaat</span><kbd>→</kbd></button>
+    </div>
+  </section>
+  <section class="tribune" aria-label="De wachtzaal">
+    <div class="zin z1"><h2>Er waren nog kandidaten.</h2><p>Eén klik en de hele zaal is iemand anders.</p></div>
+    <div class="zin z2"><h2>Licht uit.<br>Ze kijken nog.</h2></div>
+  </section>
+  <footer>
+    <h2>Slaapwel.</h2><p>Eentje houdt de wacht.</p>
+    <button class="terug" type="button">Licht aan</button>
+    <div class="klein">
+      <p>Kijkers bestaat niet. Dit is een demo van <a href="https://autom8ted.be">Autom8ted</a>.</p>
+      <details><summary>Wie maakte de dieren?</summary>
+      <p>3D-modellen van Sketchfab, <a href="https://creativecommons.org/licenses/by/4.0/deed.nl">CC BY 4.0</a>, bewerkt: vacht, ogen, licht en beweging zijn van ons.</p>
+      <ul>
+        <li><a href="https://sketchfab.com/3d-models/4b967b009126420ca06cefb8d4116080">Adorable Baby Panda — 3D Model</a> van Nordener</li>
+        <li><a href="https://sketchfab.com/3d-models/ad17f9139cba43bcaa45ebbb1d8b8a54">Cute Baby Fennec Fox 3D Model</a> van a.tandt (volgens de maker met AI gemaakt)</li>
+        <li><a href="https://sketchfab.com/3d-models/faef9fe5ace445e7b2989d1c1ece361c">Shiba</a> van zixisun02</li>
+        <li><a href="https://sketchfab.com/3d-models/c181a32a9efb49d9af36aa02927f638f">Koala Plush Toy</a> van yanix</li>
+      </ul></details>
+    </div>
+  </footer>
+</main>
+<script type="module" src="js/main.js"></script>
+</body></html>
